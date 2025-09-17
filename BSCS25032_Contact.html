@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>About Us</title>
+        <link rel="stylesheet" href = "BSCS25032_style.css">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    </head>
+    <body>
+        <nav class = "section_0">
+            <a href = "BSCS25032_Home.html"><button class = "clickables">HOME</button></a>
+            <a href = "BSCS25032_Products.html"><button class = "clickables">PRODUCTS</button></a>
+            <a href = "BSCS25032_Contact.html"><button class = "clickables">ABOUT US</button></a>
+        </nav>
+        <div class= "form_container">
+        <span class = "form">
+          <form onsubmit= "return Validator()" name = "form">
+            <label id = "heading">Fill the form</label><br>
+            <label class = "labels">Username</label><br>
+            <span class = "feilds_border"><input type= "text" id= "username" class = "feilds"><br></span>
+            <label class = "labels">Email</label><br>
+            <span class = "feilds_border"><input type= "text" id= "email" class = "feilds"><br></span>
+            <button id = "submit">Submit</button>
+          </form>
+        </span>
+        </div>
+
+        <div class = "chatbot_container">
+        <div class= "chatbot_box">
+          <h1>Chatbot</h1>
+          <div id = "chat_history"></div>
+          <div><input type= "text" placeholder = "Type here to chat ..." id = "chat-input">
+          <button onclick= "sending()" id= "sender">Send</button></div>
+        </div>
+        </div>
+       <div class="contact-container">
+    <h1 class="contact-title">About Us</h1>
+    <p class="about-text">
+      We design luxury timepieces that blend elegance, precision, 
+      and timeless craftsmanship. Every watch tells a story of excellence.
+    </p>
+
+    <div class="contact-box">
+      <p class="contact-detail"><strong>Cell:</strong> +1 555-123-4567</p>
+      <p class="contact-detail"><strong>Email:</strong> contact@alphawatches.com</p>
+      <p class="contact-detail"><strong>Location:</strong> New York, USA</p>
+    </div>
+
+    <h2 class="social-title">Follow Us</h2>
+    <div class="social-icons">
+  <a class="social-link fb" href="https://facebook.com" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a class="social-link ig" href="https://instagram.com" target="_blank">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a class="social-link li" href="https://www.linkedin.com/in/muhammad-aryan-31b756384/" target="_blank">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+</div>
+  </div>
+  <script src = "BSCS25032_script.js"></script>
+    </body>
+</html>
